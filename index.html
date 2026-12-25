@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Free money for DC students</title>
+<meta name="claude:search" content="A finder for college grants, scholarships, paid internships and free college classes open to students in Washington, DC. Answer one quick question per screen, then read a clear statement of each matching program with its amount, due date and what to do first, and mark the ones you applied to. Elegant navy and white look with a fine-line drawing of DC rowhouses and the Washington Monument. Also known as a scholarship matcher or financial aid quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1524);--ink:light-dark(#15233f,#eef1f7);--soft:light-dark(#566079,#a9b3c8);--line:light-dark(#d5dae4,#2c3750);--navy:light-dark(#15233f,#1b2a49);--blush:light-dark(#f8ecee,#251f30);--rose:light-dark(#a33a55,#f0a3b5);--petal:light-dark(#efb9c4,#8d5267)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{min-height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 'Instrument Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num{font-family:'Libre Caslon Display','Libre Caslon Text',Baskerville,Georgia,serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance;letter-spacing:-.01em}
+p{margin:0}a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}svg{display:block}
+.in{max-width:1160px;margin:auto;padding-inline:max(20px,5vw)}
+button{font:inherit;color:inherit;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 28px;border:1px solid var(--navy);border-radius:2px;background:var(--navy);color:#fff;font-weight:500;text-decoration:none;transition:background .2s}
+.btn:hover{background:var(--rose);border-color:var(--rose);color:light-dark(#fff,#15101a)}
+.txt{border:0;background:none;padding:0;min-height:44px;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+:focus-visible{outline:2px solid var(--rose);outline-offset:4px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.hero .in{padding-top:clamp(44px,7vw,92px)}
+.hero h1{font-size:clamp(46px,7.4vw,92px);max-width:13ch}
+.lead{display:flex;flex-wrap:wrap;gap:24px 60px;align-items:end;justify-content:space-between;margin-top:26px}
+.lead p{font-size:20px;max-width:44ch;color:var(--soft)}
+#street{width:100%;height:clamp(230px,27vw,390px);margin-top:clamp(20px,3vw,40px)}
+.figs{background:var(--navy);color:#fff}
+.figs .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding-block:clamp(34px,4.5vw,56px)}
+.figs .in>div+div{border-left:1px solid #ffffff33;padding-left:clamp(18px,3vw,40px)}
+.figs .num{font-size:clamp(40px,5.4vw,68px)}.figs p{color:#cdd5e6;margin-top:8px;max-width:26ch}
+@media(max-width:680px){.figs .in{grid-template-columns:minmax(0,1fr);padding-block:14px}.figs .in>div{padding:20px 0!important}.figs .in>div+div{border-left:0;border-top:1px solid #ffffff33}}
+</style>
+<div id="home">
+<section class="hero"><div class="in"><h1>College funding for Washington, DC students</h1><div class="lead"><p>Grants, scholarships, paid internships and tuition-free college classes. See which ones you may qualify for.</p><button class="btn" data-go>Check my eligibility</button></div></div>
+<svg id="street" viewBox="0 0 1440 390" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Fine-line drawing of a row of DC rowhouses, cherry trees and the Washington Monument"></svg></section>
+<section class="figs"><div class="in">
+<div><div class="num">$15,000</div><p>The most the DC Tuition Assistance Grant pays per year</p></div>
+<div><div class="num">$7,395</div><p>The largest federal Pell Grant for 2026-27</p></div>
+<div><div class="num">$17 an hour</div><p>What OSSE’s school-year internships paid in 2025-26</p></div>
+</div></section>
+<style>
+.why{padding-block:clamp(56px,8vw,110px)}
+.why .in{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:30px 70px;align-items:end}
+.why h2{font-size:clamp(34px,4.6vw,58px)}.why p{font-size:18px;color:var(--soft)}.why a{display:inline-block;margin-top:12px;font-size:15px}
+.kinds .in>div{display:grid;grid-template-columns:minmax(0,120px) minmax(0,1fr) minmax(0,1.3fr);gap:6px 30px;align-items:baseline;border-top:1px solid var(--line);padding-block:22px}
+.kinds .num{font-size:54px}.kinds h3{font-size:30px}.kinds p{color:var(--soft)}
+.end{margin-top:clamp(50px,7vw,90px);background:var(--blush);padding-block:clamp(44px,6vw,80px)}
+.end .in{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}.end h2{font-size:clamp(34px,4.6vw,56px)}
+@media(max-width:680px){.why .in{grid-template-columns:minmax(0,1fr)}.kinds .in>div{grid-template-columns:70px minmax(0,1fr)}.kinds p{grid-column:2}}
+</style>
+<section class="why"><div class="in"><h2>The class of 2024 missed about $4.4 billion in Pell Grants.</h2><div><p>That money went unclaimed because students didn’t finish the FAFSA.</p><a href="https://ncan.org/Web/News/698621.aspx" target="_blank" rel="noopener">National College Attainment Network</a></div></div></section>
+<section class="kinds"><div class="in">
+<div><span class="num" data-n="college">10</span><h3>Grants and scholarships</h3><p>Money for college that you don’t pay back.</p></div>
+<div><span class="num" data-n="work">4</span><h3>Paid work</h3><p>Summer jobs and school-year internships.</p></div>
+<div><span class="num" data-n="class">2</span><h3>College credit</h3><p>Free programs you can do while you’re in high school.</p></div>
+</div></section>
+<section class="end"><div class="in"><h2>It takes seven questions or fewer.</h2><button class="btn" data-go>Get started</button></div></section>
+</div>
+<style>
+#quiz{min-height:100vh;min-height:100dvh}
+#quiz .in{max-width:800px;padding-block:22px 50px}
+.top{display:flex;align-items:center;justify-content:space-between;min-height:48px;color:var(--soft)}
+.prog{height:1px;background:var(--line);margin-top:10px}.prog i{display:block;height:3px;translate:0 -1px;background:var(--rose);transition:width .35s}
+#quiz h2{font-size:clamp(36px,5.6vw,58px);margin:clamp(36px,7vh,76px) 0 28px;outline:0}
+#opts{border-top:1px solid var(--line)}
+#opts button{display:flex;align-items:center;gap:18px;width:100%;text-align:left;min-height:62px;padding:12px 6px;border:0;border-bottom:1px solid var(--line);background:none;font-size:19px;transition:background .15s,padding .15s}
+#opts button::before{content:"";flex:none;width:18px;height:18px;border:1px solid var(--soft);border-radius:50%}
+#opts button:hover{background:var(--blush);padding-left:16px}#opts button[aria-pressed=true]::before{background:var(--rose);border-color:var(--rose);box-shadow:inset 0 0 0 4px var(--bg)}
+#quiz .in>p{padding-top:28px;font-size:15px;color:var(--soft)}
+</style>
+<section id="quiz" hidden><div class="in"><div class="top"><button id="back" class="txt">Back</button><span id="count"></span></div><div class="prog" aria-hidden="true"><i id="bar"></i></div><h2 id="ask" tabindex="-1"></h2><div id="opts"></div><p>Your answers stay in this browser. They aren’t sent to anyone.</p></div></section>
+<style>
+#res .rh{padding-top:26px}.links{display:flex;gap:26px;color:var(--soft)}
+#head{font-size:clamp(42px,6.4vw,78px);outline:0;margin-top:30px;max-width:17ch}
+#first{background:var(--navy);color:#fff;margin-top:36px}#first .in{padding-block:clamp(30px,4vw,48px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px 60px;align-items:center}
+#first .num{font-size:clamp(56px,8vw,100px)}#first .num small{display:block;font:400 17px/1.4 'Instrument Sans',sans-serif;letter-spacing:0;color:#cdd5e6}
+#first h3{font-size:clamp(28px,3.4vw,40px)}#first p{color:#cdd5e6;margin:10px 0 20px;max-width:52ch}#first .btn{background:#fff;color:#15233f;border-color:#fff}#first .btn:hover{background:#f8dfe4}
+.chips{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:34px}
+.chips button{border:0;background:none;padding:0;min-height:44px;color:var(--soft);border-bottom:2px solid transparent}.chips button[aria-pressed=true]{color:var(--ink);border-color:var(--rose)}
+.sec{font-size:34px;margin:38px 0 14px}
+.row{display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr) minmax(0,190px);gap:8px 36px;border-top:1px solid var(--line);padding-block:24px}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row .num{font-size:38px}.row .num small{display:block;font:400 15px/1.4 'Instrument Sans',sans-serif;letter-spacing:0;color:var(--soft)}
+.sub{font-size:15px;line-height:1.45;color:var(--soft);margin-top:8px}
+.row h4{font:600 20px/1.3 'Instrument Sans',sans-serif;margin:0}.due{color:var(--rose);font-weight:500;margin-top:2px}.due.g{color:var(--soft)}
+.row details p{max-width:60ch;margin-bottom:10px}.row summary{min-height:44px;display:inline-flex;align-items:center;cursor:pointer;color:var(--soft);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.act{display:flex;flex-direction:column;align-items:flex-start;gap:4px}.act a{min-height:44px;display:inline-flex;align-items:center;font-weight:500}
+.act button{color:var(--soft)}.act button[aria-pressed=true]{color:var(--rose)}
+footer{border-top:1px solid var(--line);margin-top:60px;padding-block:32px 44px;color:var(--soft);font-size:15px}footer p{max-width:78ch;margin-bottom:10px}
+@media(max-width:760px){.row{grid-template-columns:minmax(0,1fr)}.act{flex-direction:row;gap:26px}#first .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="res" hidden><div class="in rh"><div class="links"><button id="edit" class="txt">Change my answers</button><button id="again" class="txt">Start over</button></div><h2 id="head" tabindex="-1"></h2></div><div id="first"></div><div class="in"><div class="chips" id="chips"></div><div id="list"></div></div>
+<footer><div class="in"><p>Check the official page before you apply. Last updated <span id="upd"></span>, and each program makes the final decision.</p><p>Don’t add all the amounts together. Some grants only cover what’s left after your other aid.</p><p>“Likely” dates are guesses based on last year. DC Futures isn’t listed because it wasn’t taking new students for 2026-27.</p></div></footer></section>
+<script src="programs.js"></script>
+<script>
+{
+const day=s=>Date.parse(s+'T00:00Z')/864e5,nice=s=>new Date(s+'T00:00Z').toLocaleDateString('en-US',{timeZone:'UTC',month:'long',day:'numeric'});
+const today=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York'}).format(new Date());
+const val=(x,a)=>typeof x==='function'?x(a):x;
+function match(a,t){
+ a={...a,age:+a.age};
+ return P.filter(p=>p.ok(a)).map(p=>{let k=3,s='No date yet',o=9e9;
+  if(p.from){const f=day(p.from),e=day(p.to),d=day(t);
+   if(d>e&&!p.open){k=4;s=p.sure?'Closed for this round':'May be closed';o=e}
+   else if(p.open){k=1;s='Open now';o=0}
+   else if(d>=f){k=p.sure?1:2;s=p.sure?(e-d===0?'Due today':`Due in ${e-d} day${e-d===1?'':'s'}`):'May be open now';o=e;if(p.sure&&e-d<=21)k=0}
+   else{k=p.sure?1:2;s=p.sure?`Opens ${nice(p.from)}`:`Likely opens around ${nice(p.from)}`;o=p.sure?e:f}}
+  return{p,k,s,o,amt:val(p.amt,a),sub:val(p.sub,a)}}).sort((x,y)=>x.k-y.k||x.o-y.o)}
+
+const $=i=>document.getElementById(i);
+// ---- fine-line drawing ----
+const R=(x,y,w,h,e='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" ${e}/>`;
+const win=(x,y,w,h,arch)=>(arch?`<path d="M${x} ${y+h}V${y+w/2}a${w/2} ${w/2} 0 0 1 ${w} 0V${y+h}z"/><path d="M${x-4} ${y+w/2}a${w/2+4} ${w/2+4} 0 0 1 ${w+8} 0" fill="none"/>`:R(x,y,w,h)+R(x-3,y-6,w+6,4))+`<path d="M${x+w/2} ${y+(arch?1:0)}V${y+h}M${x} ${y+h*.52}h${w}" stroke-width=".7"/>`+R(x-4,y+h,w+8,3);
+function house(x,G,w,h,t,f=3){const y=G-h,fh=h/f;let s=R(x,y,w,h);
+ for(let i=1;i<f;i++)s+=`<path d="M${x} ${G-fh*i}h${w}" stroke-width=".6"/>`;
+ if(t===1){const b=w*.46,m=x+b/2;s+=R(x+b,y-12,w-b+3,12)+`<path d="M${x+b} ${y-8}h${w-b}" stroke-width=".6"/>`+R(x,y-20,b,h+20)+`<path d="M${x+b*.2} ${y-20}V${G}M${x+b*.8} ${y-20}V${G}" stroke-width=".6"/>`+R(x-3,y-25,b+6,5)+`<path d="M${x-4} ${y-25}L${m} ${y-78}L${x+b+4} ${y-25}zM${m} ${y-78}V${y-92}"/><path d="M${x+b*.2} ${y-25}L${m} ${y-78}L${x+b*.8} ${y-25}M${x+b*.16} ${y-42}h${b*.68}M${x+b*.3} ${y-58}h${b*.4}" fill="none" stroke-width=".6"/><circle cx="${m}" cy="${y-94}" r="2.500"/>`}
+ else if(t===2){s+=`<path d="M${x-3} ${y}L${x+10} ${y-52}H${x+w-10}L${x+w+3} ${y}z"/>`;for(let i=1;i<6;i++)s+=`<path d="M${x-3+i*2.3} ${y-i*9}H${x+w+3-i*2.3}" stroke-width=".5"/>`;[.27,.73].forEach(k=>{const q=x+w*k;s+=R(q-12,y-36,24,32)+`<path d="M${q-17} ${y-36}L${q} ${y-50}L${q+17} ${y-36}z"/>`+R(q-7,y-31,14,24)+`<path d="M${q} ${y-31}v24" stroke-width=".7"/>`});s+=R(x-4,y-4,w+8,4)}
+ else{s+=R(x-5,y-30,w+10,5)+R(x,y-25,w,25)+`<path d="M${x+w/2-24} ${y-30}L${x+w/2} ${y-46}L${x+w/2+24} ${y-30}z"/>`;for(let q=x+5;q<x+w-5;q+=11)s+=R(q,y-24,4,9,'stroke-width=".7"');s+=`<path d="M${x} ${y-9}h${w}M${x} ${y-5}h${w}" stroke-width=".6"/>`}
+ const ww=w*.17,wh=fh*.56;for(let i=0;i<f;i++)for(let k=0;k<2;k++)if(!(i===f-1&&k))s+=win(x+(k?w*.65:w*.145),y+fh*i+fh*.22,ww,wh,(i+t)%2===0);
+ const dw=w*.17,dh=fh*.7,X=x+w*.65;return s+R(X-5,G-dh-16,dw+10,dh+10)+R(X,G-dh-6,dw,dh)+R(X+4,G-dh,dw-8,dh*.4,'stroke-width=".7"')+R(X+4,G-dh*.45,dw-8,dh*.32,'stroke-width=".7"')+R(X-9,G-7,dw+18,4)+R(X-14,G-3,dw+28,5)}
+function tree(x,G,k,sd){let s=`<g transform="translate(${x} ${G}) scale(${k})"><path d="M-4 0C-3-40-6-60-26-92M-1-52C4-78 10-90 26-108M4 0C3-34 3-48 8-66M-14-76L-34-84M12-86L34-90M0-60L0-120" fill="none"/><g stroke="none" fill="var(--petal)">`,r=sd;const rnd=()=>(r=(r*16807)%2147483647)/2147483647;for(let i=0;i<190;i++){const a=rnd()*6.283,q=Math.sqrt(rnd());s+=`<circle cx="${(Math.cos(a)*q*58).toFixed(1)}" cy="${(-116+Math.sin(a)*q*42).toFixed(1)}" r="${(1.6+rnd()*2.6).toFixed(1)}" opacity="${(.45+rnd()*.55).toFixed(2)}"/>`}return s+'</g></g>'}
+{const G=366;let s='<g stroke="var(--ink)" stroke-width="1.2" fill="var(--bg)" stroke-linejoin="round">';
+ s+=`<path d="M703 ${G}L709 44L720 14L731 44L737 ${G}z"/><path d="M720 14L723 44L725 ${G}M709 44h22M707.500 130h25" fill="none" stroke-width=".7"/>`;
+ [[-40,136,200,0],[96,146,236,1],[242,132,190,2],[374,150,226,0],[524,128,180,1],[788,128,184,2],[916,152,232,1],[1068,134,196,0],[1202,146,214,2],[1348,140,204,1]].forEach(([x,w,h,t])=>s+=house(x,G,w,h,t));
+ s+=`<path d="M0 ${G}H1440" stroke-width="1.6"/><path d="M0 ${G+9}H1440" stroke-width=".7"/>`+[[236,.82,7],[664,.7,31],[776,.74,53],[1062,.84,97],[1424,.8,11],[30,.78,23]].map(([x,k,d])=>tree(x,G,k,d)).join('');
+ $('street').innerHTML=s+'</g>'}
+const Q=[
+['dc','Do you live in DC?',[['y','Yes'],['n','No']]],
+['stage','Where are you in school?',[['9','9th grade'],['10','10th grade'],['11','11th grade'],['12','12th grade'],['cc','Community college'],['col','Four-year college'],['gap','Done with high school, not in college']]],
+['age','How old are you?',[['13','Under 14'],['14','14 or 15'],['16','16 or 17'],['18','18 to 21'],['22','22 to 24'],['25','25 or older']]],
+['hs','What kind of high school?',[['pub','DC public or charter'],['oth','Private or somewhere else'],['ged','GED or NEDP']]],
+['plan','What college do you want or go to?',[['pub','Public college outside DC'],['area','College in the DC area'],['hbcu','Private HBCU'],['priv','Another private college'],['any','Not sure yet'],['none','I’m not planning on college']]],
+['gpa','What’s your GPA?',[['3','3.0 or higher'],['2.5','2.5 to 2.9'],['2','Below 2.5'],['?','Not sure']]],
+['need','Is paying for college hard for your family?',[['y','Yes or probably'],['n','No']]]];
+const kind=id=>P.find(p=>p.id===id)?.t||'college';
+let S={a:{},i:0,v:'home',f:'all'},done={};
+try{done=JSON.parse(localStorage.getItem('dcmoney-done')||'{}')}catch{}
+try{S.a=JSON.parse(sessionStorage.getItem('dcmoney-a')||'{}')}catch{}
+const keep=()=>{try{sessionStorage.setItem('dcmoney-a',JSON.stringify(S.a));localStorage.setItem('dcmoney-done',JSON.stringify(done))}catch{}};
+// Skip questions that can't change this person's results
+const asks=()=>Q.filter(([k])=>!(['plan','gpa','need'].includes(k)&&['9','10'].includes(S.a.stage))&&!(['gpa','need'].includes(k)&&S.a.plan==='none'));
+const full=()=>({dc:'n',age:16,stage:'9',hs:'oth',plan:'any',gpa:'?',need:'n',cs:'n',...S.a});
+
+function show(v,focus){S.v=v;$('home').hidden=v!=='home';$('quiz').hidden=v!=='quiz';$('res').hidden=v!=='res';if(v==='quiz')quiz();if(v==='res')res();if(focus){scrollTo(0,0);(v==='quiz'?$('ask'):v==='res'?$('head'):document.body).focus({preventScroll:true})}}
+function quiz(){const q=asks();S.i=Math.min(S.i,q.length-1);const[k,t,o]=q[S.i];
+ $('ask').textContent=t;$('count').textContent=`${S.i+1} of ${q.length}`;$('bar').style.width=(S.i+1)/q.length*100+'%';
+ $('opts').innerHTML=o.map(([v,l])=>`<button data-v="${v}" aria-pressed="${S.a[k]===v}">${l}</button>`).join('')}
+const amt=s=>s.replace(/^(Up to|About) /,'<small>$1</small>');
+function res(){const all=match(full(),today()),m=all.filter(r=>S.f==='all'||kind(r.p.id)===S.f),n=all.length;
+ $('head').textContent=n?`You may qualify for ${n} program${n===1?'':'s'}`:'No matches with these answers';
+ const x=all.find(r=>r.k<3&&!done[r.p.id]);
+ $('first').innerHTML=`<div class="in">${!n?'<p>Most of these need you to live in DC or be headed to college. Try changing an answer, or ask a school counselor about others.</p>':x?`<div class="num">${amt(x.amt)}<small>${x.sub}</small></div><div><h3>Start here: ${x.p.n}</h3><p>${x.s}. ${x.p.tip}</p><a class="btn" href="${x.p.u}" target="_blank" rel="noopener">Go to the official page</a></div>`:'<p>You’re caught up. Check back when more applications open.</p>'}</div>`;
+ const have=new Set(all.map(r=>kind(r.p.id)));
+ $('chips').hidden=have.size<2;$('chips').innerHTML=[['all','All'],['college','Grants and scholarships'],['work','Paid work'],['class','College credit']].filter(([k])=>k==='all'||have.has(k)).map(([k,l])=>`<button data-f="${k}" aria-pressed="${S.f===k}">${l}</button>`).join('');
+ const row=r=>{const p=r.p,d=!!done[p.id];return`<div class="row" id="${p.id}"><div><div class="num">${amt(r.amt)}</div><p class="sub">${r.sub}</p></div><div><h4>${p.n}</h4><p class="due${r.k<2?'':' g'}">${r.s}</p><details><summary>Who it’s for and when</summary><p>${p.who}</p><p>${p.when}</p><p>${p.tip}</p></details></div><div class="act"><a href="${p.u}" target="_blank" rel="noopener">Official page</a><button class="txt" data-d="${p.id}" aria-pressed="${d}">${d?'Applied':'Mark as applied'}</button></div></div>`};
+ const sec=(h,l)=>l.length?`<h3 class="sec">${h}</h3><div>${l.map(row).join('')}</div>`:'';
+ const td=m.filter(r=>!done[r.p.id]);
+ $('list').innerHTML=sec('Do these first',td.filter(r=>r.k<2))+sec('Opening later',td.filter(r=>r.k===2))+sec('No dates posted',td.filter(r=>r.k===3))+sec('Closed for now',td.filter(r=>r.k===4))+sec('Applied',m.filter(r=>done[r.p.id]))}
+$('upd').textContent=UPDATED;document.querySelectorAll('[data-n]').forEach(e=>e.textContent=P.filter(p=>kind(p.id)===e.dataset.n).length);
+const go=(v,f=1)=>{if(location.hash.slice(1)!==v){try{history.pushState(null,'','#'+v)}catch{}}show(v,f)};
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{S.i=0;go('quiz')});
+$('opts').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.a[asks()[S.i][0]]=b.dataset.v;keep();if(S.i<asks().length-1){S.i++;show('quiz',1)}else{S.f='all';go('res')}};
+$('back').onclick=()=>{if(S.i){S.i--;show('quiz',1)}else go('home')};
+$('edit').onclick=()=>{S.i=0;go('quiz')};$('again').onclick=()=>{S.a={};S.i=0;keep();go('home')};
+$('chips').onclick=e=>{const b=e.target.closest('button');if(b){S.f=b.dataset.f;res()}};
+$('list').onclick=e=>{const b=e.target.closest('[data-d]');if(!b)return;const i=b.dataset.d;done[i]=!done[i];keep();res();document.querySelector(`[data-d="${i}"]`)?.focus({preventScroll:true})};
+const route=()=>{const h=location.hash.slice(1);show(h==='quiz'?'quiz':h==='res'&&S.a.stage?'res':'home')};
+addEventListener('popstate',route);
+const hot=window.claude?.hot;hot?.snapshot?.(()=>S);
+const boot=d=>{if(d&&d.a){S={...S,...d};show(S.v)}else route()};
+hot?.ready?hot.ready(boot):boot(hot?.data);
+}
+</script>
+</body></html>
