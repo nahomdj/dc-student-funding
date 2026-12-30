@@ -73,7 +73,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 </style>
 <section id="quiz" hidden><div class="in"><div class="top"><button id="back" class="txt">Back</button><span id="count"></span></div><div class="prog" aria-hidden="true"><i id="bar"></i></div><h2 id="ask" tabindex="-1"></h2><div id="opts"></div><p>Your answers stay in this browser. They aren’t sent to anyone.</p></div></section>
 <style>
-#res .rh{padding-top:26px}.links{display:flex;gap:26px;color:var(--soft)}
+#res .rh{padding-top:26px}.links{display:flex;flex-wrap:wrap;gap:0 26px;color:var(--soft)}
 #head{font-size:clamp(42px,6.4vw,78px);outline:0;margin-top:30px;max-width:17ch}
 #first{background:var(--navy);color:#fff;margin-top:36px}#first .in{padding-block:clamp(30px,4vw,48px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px 60px;align-items:center}
 #first .num{font-size:clamp(56px,8vw,100px)}#first .num small{display:block;font:400 17px/1.4 'Instrument Sans',sans-serif;letter-spacing:0;color:#cdd5e6}
@@ -92,7 +92,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 footer{border-top:1px solid var(--line);margin-top:60px;padding-block:32px 44px;color:var(--soft);font-size:15px}footer p{max-width:78ch;margin-bottom:10px}
 @media(max-width:760px){.row{grid-template-columns:minmax(0,1fr)}.act{flex-direction:row;flex-wrap:wrap;gap:0 26px}#first .in{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section id="res" hidden><div class="in rh"><div class="links"><button id="edit" class="txt">Change my answers</button><button id="again" class="txt">Start over</button></div><h2 id="head" tabindex="-1"></h2></div><div id="first"></div><div class="in"><div class="chips" id="chips"></div><div id="list"></div></div>
+<section id="res" hidden><div class="in rh"><div class="links"><button id="edit" class="txt">Change my answers</button><button id="copy" class="txt">Copy my list</button><button id="again" class="txt">Start over</button></div><h2 id="head" tabindex="-1"></h2></div><div id="first"></div><div class="in"><div class="chips" id="chips"></div><div id="list"></div></div>
 <footer><div class="in"><p>Check the official page before you apply. Last updated <span id="upd"></span>, and each program makes the final decision.</p><p>Don’t add all the amounts together. Some grants only cover what’s left after your other aid.</p><p>“Likely” dates are guesses based on last year. DC Futures isn’t listed because it wasn’t taking new students for 2026-27.</p></div></footer></section>
 <script src="programs.js"></script>
 <script>
@@ -168,6 +168,9 @@ document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{S.i=0;go('quiz'
 $('opts').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.a[asks()[S.i][0]]=b.dataset.v;keep();if(S.i<asks().length-1){S.i++;show('quiz',1)}else{S.f='all';go('res')}};
 $('back').onclick=()=>{if(S.i){S.i--;show('quiz',1)}else go('home')};
 $('edit').onclick=()=>{S.i=0;go('quiz')};$('again').onclick=()=>{S.a={};S.i=0;keep();go('home')};
+$('copy').onclick=async()=>{const l=match(full(),today()).filter(r=>r.k<4&&!done[r.p.id]),t='DC student funding I may qualify for\n\n'+l.map((r,i)=>`${i+1}. ${r.p.n} (${r.amt})\n${r.s}\n${r.p.u}`).join('\n\n');let ok=1;
+ try{await navigator.clipboard.writeText(t)}catch{const x=document.createElement('textarea');x.value=t;document.body.append(x);x.select();ok=document.execCommand('copy');x.remove()}
+ $('copy').textContent=ok?'Copied':'Couldn’t copy';setTimeout(()=>$('copy').textContent='Copy my list',2000)};
 $('chips').onclick=e=>{const b=e.target.closest('button');if(b){S.f=b.dataset.f;res()}};
 $('list').onclick=e=>{const b=e.target.closest('[data-d]');if(!b)return;const i=b.dataset.d;done[i]=!done[i];keep();res();document.querySelector(`[data-d="${i}"]`)?.focus({preventScroll:true})};
 const route=()=>{const h=location.hash.slice(1);show(h==='quiz'?'quiz':h==='res'&&S.a.stage?'res':'home')};
