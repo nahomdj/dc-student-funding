@@ -55,7 +55,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 <section class="kinds"><div class="in">
 <div><span class="num" data-n="college">10</span><h3>Grants and scholarships</h3><p>Money for college that you don’t pay back.</p></div>
 <div><span class="num" data-n="work">4</span><h3>Paid work</h3><p>Summer jobs and school-year internships.</p></div>
-<div><span class="num" data-n="class">2</span><h3>College credit</h3><p>Free programs you can do while you’re in high school.</p></div>
+<div><span class="num" data-n="class">2</span><h3>Classes and training</h3><p>Free college classes in high school, and job training after.</p></div>
 </div></section>
 <section class="end"><div class="in"><h2>It takes seven questions or fewer.</h2><button class="btn" data-go>Get started</button></div></section>
 </div>
@@ -157,7 +157,7 @@ function res(){const all=match(full(),today()),m=all.filter(r=>S.f==='all'||kind
  const x=all.find(r=>r.k<3&&!done[r.p.id]);
  $('first').innerHTML=`<div class="in">${!n?'<p>Most of these need you to live in DC or be headed to college. Try changing an answer, or ask a school counselor about others.</p>':x?`<div class="num">${amt(x.amt)}<small>${x.sub}</small></div><div><h3>Start here: ${x.p.n}</h3><p>${x.s}. ${x.p.tip}</p><a class="btn" href="${x.p.u}" target="_blank" rel="noopener">Go to the official page</a></div>`:'<p>You’re caught up. Check back when more applications open.</p>'}</div>`;
  const have=new Set(all.map(r=>kind(r.p.id)));
- $('chips').hidden=have.size<2;$('chips').innerHTML=[['all','All'],['college','Grants and scholarships'],['work','Paid work'],['class','College credit']].filter(([k])=>k==='all'||have.has(k)).map(([k,l])=>`<button data-f="${k}" aria-pressed="${S.f===k}">${l}</button>`).join('');
+ $('chips').hidden=have.size<2;$('chips').innerHTML=[['all','All'],['college','Grants and scholarships'],['work','Paid work'],['class','Classes and training']].filter(([k])=>k==='all'||have.has(k)).map(([k,l])=>`<button data-f="${k}" aria-pressed="${S.f===k}">${l}</button>`).join('');
  const row=r=>{const p=r.p,d=!!done[p.id];return`<div class="row" id="${p.id}"><div><div class="num">${amt(r.amt)}</div><p class="sub">${r.sub}</p></div><div><h4>${p.n}</h4><p class="due${r.k<2?'':' g'}">${r.s}</p><details><summary>Who it’s for and when</summary><p>${p.who}</p><p>${p.when}</p><p>${p.tip}</p></details></div><div class="act"><a href="${p.u}" target="_blank" rel="noopener">Official page</a>${cal(r)?`<a class="cal" href="${cal(r).replaceAll('&','&amp;')}" target="_blank" rel="noopener">Add to calendar</a>`:''}<button class="txt" data-d="${p.id}" aria-pressed="${d}">${d?'Applied':'Mark as applied'}</button></div></div>`};
  const sec=(h,l)=>l.length?`<h3 class="sec">${h}</h3><div>${l.map(row).join('')}</div>`:'';
  const td=m.filter(r=>!done[r.p.id]);
