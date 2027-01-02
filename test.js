@@ -7,6 +7,7 @@ for(const p of P){
  if(!/^https:\/\//.test(p.u))bad.push(`${p.id}: link is not https`);
  if(!!p.from!==!!p.to)bad.push(`${p.id}: needs both dates or neither`);
  if(p.from&&(!d.test(p.from)||!d.test(p.to)||p.from>p.to||![0,1].includes(p.sure)))bad.push(`${p.id}: bad dates`);
+ if(p.sure&&p.to&&!p.open){const m=new Date(p.to+'T00:00Z').toLocaleDateString('en-US',{timeZone:'UTC',month:'long',day:'numeric'});if(!new RegExp(m+'(?!\\d)').test(p.when))bad.push(`${p.id}: "when" doesn't mention ${m}`)}
  if(p.t&&!['work','class'].includes(p.t))bad.push(`${p.id}: bad type`);
 }
 const seen=new Set();
